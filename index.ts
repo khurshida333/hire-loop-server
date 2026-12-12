@@ -37,7 +37,7 @@ const paymentsCollection = db.collection('payments');
 const seekersCollection = db.collection("seekers")
   const companiesCollection = db.collection("companies")
 
-export async function connectToMongoDB() {
+async function connectToMongoDB() {
   try {
     await client.connect();
     console.log('You successfully connected to MongoDB!');
